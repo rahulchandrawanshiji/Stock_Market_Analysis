@@ -104,4 +104,14 @@ Created a separate summary sheet for NIFTY 50 to analyze benchmark performance a
 - Daily return and drawdown calculations added.
 - Stock performance summary created.
 - NIFTY 50 summary created.
+
+### 6. Pivot Table Analysis
+
+Created PivotTables to analyze and compare stock performance across the five selected companies.
+
+- Summarized average volume and trading activity.
+- Analyzed average daily returns.
+- Compared drawdown and volatility rankings.
+- Evaluated overall stock ranking scores.
+- Used PivotTables to organize and summarize calculated stock metrics.
 - Further analysis and dashboard development pending.
