@@ -1,6 +1,12 @@
 # Stock Market Analysis
 
-## Project Information
+## 1. Project Overview
+
+This project analyzes the historical stock market performance of five major Indian companies and compares their performance against the NIFTY 50 benchmark.
+
+The objective is to evaluate stock returns, trading activity, volatility and market risk using historical daily stock data.
+
+## 2. Project Information
 
 | Section | Information |
 |---|---|
@@ -11,16 +17,13 @@
 | Frequency | Daily |
 | Companies | Reliance, TCS, Infosys, HDFC Bank, ICICI Bank |
 | Benchmark | NIFTY 50 |
-| Tools | Microsoft Excel |
-| Data Download | Website links and download steps |
-| Project Status | Data collection and Excel analysis in progress |
+| Primary Tool | Microsoft Excel |
+| Project Status | Dashboard Development in Progress |
 
-## Project Folder Structure
+## 3. Project Folder Structure
 
 ```text
 Stock_Market_Analysis/
-│
-├── Final_Dashboard/
 │
 ├── Raw_Data/
 │   ├── RELIANCE.xlsx
@@ -33,57 +36,25 @@ Stock_Market_Analysis/
 ├── Working_File/
 │   └── Stock_Analysis_Working.xlsx
 │
+├── Dashboard_Processing/
+│   └── Dashboard_Progress.png
+│
+├── Final_Dashboard/
+│
 └── README.md
 ```
 
-## Excel Analysis – Completed Work
+## 4. Data Collection and Cleaning
 
-### 1. Data Cleaning
-
-- Collected daily historical stock data for five companies.
-- Checked and removed duplicate records.
+- Collected historical daily stock data for five companies.
+- Collected NIFTY 50 benchmark data.
+- Removed duplicate records.
 - Removed non-EQ records.
-- Checked blank rows and missing values.
+- Checked missing values and blank rows.
 - Verified date ranges and data consistency.
-- Organized cleaned stock data for further analysis.
+- Organized cleaned datasets for analysis.
 
-### 2. All_Stocks Sheet
-
-Combined the cleaned data of all five companies into one sheet.
-
-Added the following calculated columns:
-
-| Column | Description |
-|---|---|
-| Stock_Name | Name of the company |
-| Daily Return % | Daily percentage change in closing price |
-| Running Peak | Highest closing price reached up to that date |
-| Drawdown % | Percentage decline from the running peak |
-
-### 3. Stock_Summary Sheet
-
-Created a summary to compare the performance and risk of all five companies.
-
-| Metric | Description |
-|---|---|
-| Stock_Name | Company name |
-| First Close | First available closing price |
-| Latest Close | Most recent closing price |
-| Total Return % | Overall percentage return |
-| Average Daily Return | Average daily percentage return |
-| Annualized Volatility | Annualized measure of price fluctuations |
-| Highest Price | Highest recorded price |
-| Lowest Price | Lowest recorded price |
-| Maximum Drawdown % | Largest decline from a running peak |
-| Average Daily Volume | Average number of shares traded daily |
-
-### 4. NIFTY_Summary Sheet
-
-Created a separate summary sheet for NIFTY 50 to analyze benchmark performance and compare it with the selected stocks.
-
-### 5. Company Data Cleaning Status
-
-#### RELIANCE – Current Status
+### RELIANCE – Data Cleaning Status
 
 | Detail | Result |
 |---|---:|
@@ -96,22 +67,105 @@ Created a separate summary sheet for NIFTY 50 to analyze benchmark performance a
 | Last date | 23-Nov-2026 |
 | Blank rows | 0 |
 
-## Project Status
+## 5. Data Transformation and Calculations
+
+Combined all five company datasets into one consolidated sheet named `All Stock Data`.
+
+Added calculated columns:
+
+- Stock_Name
+- Daily Return %
+- Running Peak
+- Drawdown %
+
+Created separate summary sheets:
+
+**Stock Summary**
+- First Close
+- Latest Close
+- Total Return %
+- Average Daily Return
+- Annualized Volatility
+- Highest Price
+- Lowest Price
+- Maximum Drawdown %
+- Average Daily Volume
+
+**NIFTY Summary**
+- Created a separate benchmark summary to evaluate NIFTY 50 performance.
+
+## 6. Stock Performance and Risk Analysis
+
+Calculated financial KPIs and analyzed:
+
+- Total stock returns
+- Average daily returns
+- Annualized volatility
+- Highest and lowest prices
+- Maximum drawdown
+- Average daily trading volume
+- Performance comparison against NIFTY 50
+
+## 7. PivotTable Analysis
+
+Created PivotTables to summarize and compare stock performance.
+
+- Average trading volume analysis
+- Average monthly return comparison
+- Stock performance ranking
+- Drawdown ranking
+- Volatility ranking
+- Overall stock ranking score
+
+## 8. Dashboard Development
+
+Created five charts for visual analysis:
+
+1. Stock Price Trend Analysis
+2. Monthly Stock Returns Comparison
+3. Stock Performance Comparison – Total Returns
+4. Average Daily Trading Volume by Stock
+5. Risk vs Return Analysis
+
+### Dashboard Preview
+
+The dashboard is currently under development. KPI cards, slicers and final formatting are still in progress.
+
+![Dashboard Progress](dashboard%20processing/Screenshot%202026-11-27%20132054.png)
+
+## 9. Updated Project Progress
+
+| Phase | Task | Status |
+|---|---|---|
+| 1 | Data Collection | Completed |
+| 2 | Data Cleaning | Completed |
+| 3 | Data Transformation | Completed |
+| 4 | Financial KPI Calculations | Completed |
+| 5 | Stock Performance & Risk Analysis | Completed |
+| 6 | PivotTables | Completed |
+| 7 | All 5 Charts | Completed |
+| 8 | KPI Cards and Slicers | Next |
+| 9 | Dashboard Formatting and Validation | Pending |
+| 10 | Documentation and GitHub Update | In Progress |
+
+## 10. Current Project Status
 
 - Data collection completed.
-- Data cleaning completed for five companies.
-- Combined stock dataset created.
-- Daily return and drawdown calculations added.
-- Stock performance summary created.
-- NIFTY 50 summary created.
+- Data cleaning completed.
+- Data transformation completed.
+- Financial KPI calculations completed.
+- Stock performance and risk analysis completed.
+- PivotTable analysis completed.
+- All five charts created.
+- Dashboard development in progress.
 
-### 6. Pivot Table Analysis
+**Next Steps:**
+- Create KPI cards.
+- Add interactive slicers.
+- Complete dashboard formatting.
+- Validate calculations and dashboard visuals.
+- Publish the final dashboard.
 
-Created PivotTables to analyze and compare stock performance across the five selected companies.
+## 11. Project Objective
 
-- Summarized average volume and trading activity.
-- Analyzed average daily returns.
-- Compared drawdown and volatility rankings.
-- Evaluated overall stock ranking scores.
-- Used PivotTables to organize and summarize calculated stock metrics.
-- Further analysis and dashboard development pending.
+The final objective is to build an interactive stock market analysis dashboard that helps compare five major Indian companies against the NIFTY 50 benchmark using historical financial data.
